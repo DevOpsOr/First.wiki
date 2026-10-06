@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Developer-Environment]]
+* [[Developer Environment]]
 * **Предстоящие события**
   * [[События-Января]]
   * [[События-Февраля]]
