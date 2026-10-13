@@ -8,3 +8,4 @@ graph LR
     A[Написание кода] --> B[Commit]
     B --> C[Push в GitHub]
     C --> D[Готово!]
+```
